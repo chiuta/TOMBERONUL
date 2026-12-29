@@ -1,0 +1,335 @@
+{
+  "id": "tomberonul",
+  "name": "TOMBERONUL",
+  "tagline": "unde duci la reciclat",
+  "singular": "Punct de reciclare",
+  "icon": "♻️",
+  "color": "#33691e",
+  "data": "https://chiuta.ro/vatra-date/tomberonul/",
+  "tag": "vatra-tomberonul",
+  "version": "0.6.0",
+  "fields": {
+    "recycling_type": "Tip",
+    "recycling:paper": "Hârtie",
+    "recycling:plastic": "Plastic",
+    "recycling:plastic_bottles": "Sticle de plastic",
+    "recycling:glass_bottles": "Sticle de sticlă",
+    "recycling:glass": "Sticlă",
+    "recycling:cans": "Doze",
+    "recycling:clothes": "Haine",
+    "recycling:batteries": "Baterii",
+    "recycling:small_appliances": "Electrocasnice mici",
+    "opening_hours": "Program",
+    "operator": "Administrator"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "container": "container",
+    "centre": "centru de colectare"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "full": "🗑️ Plin",
+    "gone": "❌ Nu mai există"
+  },
+  "bad": [
+    "full",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "centre",
+      "tag": "recycling_type",
+      "value": "centre",
+      "label": "🏭 Centre"
+    },
+    {
+      "id": "glass",
+      "tag": "recycling:glass_bottles",
+      "value": "yes",
+      "label": "🍾 Sticle"
+    },
+    {
+      "id": "bat",
+      "tag": "recycling:batteries",
+      "value": "yes",
+      "label": "🔋 Baterii"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "where to recycle",
+      "singular": "Recycling point",
+      "fields": {
+        "recycling_type": "Type",
+        "recycling:paper": "Paper",
+        "recycling:plastic": "Plastic",
+        "recycling:plastic_bottles": "Plastic bottles",
+        "recycling:glass_bottles": "Glass bottles",
+        "recycling:glass": "Glass",
+        "recycling:cans": "Cans",
+        "recycling:clothes": "Clothes",
+        "recycling:batteries": "Batteries",
+        "recycling:small_appliances": "Small appliances",
+        "opening_hours": "Hours",
+        "operator": "Operator"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "container": "container",
+        "centre": "recycling centre"
+      },
+      "reports": {
+        "ok": "✅ Working",
+        "full": "🗑️ Full",
+        "gone": "❌ No longer there"
+      },
+      "filters": {
+        "centre": "🏭 Centres",
+        "glass": "🍾 Glass bottles",
+        "bat": "🔋 Batteries"
+      }
+    },
+    "hu": {
+      "tagline": "hova vidd a szelektívet",
+      "singular": "Gyűjtőpont",
+      "fields": {
+        "recycling_type": "Típus",
+        "recycling:paper": "Papír",
+        "recycling:plastic": "Műanyag",
+        "recycling:plastic_bottles": "PET-palack",
+        "recycling:glass_bottles": "Üvegpalack",
+        "recycling:glass": "Üveg",
+        "recycling:cans": "Fémdoboz",
+        "recycling:clothes": "Ruha",
+        "recycling:batteries": "Elemek",
+        "recycling:small_appliances": "Kis háztartási gépek",
+        "opening_hours": "Nyitvatartás",
+        "operator": "Üzemeltető"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "container": "konténer",
+        "centre": "hulladékudvar"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "full": "🗑️ Tele",
+        "gone": "❌ Már nincs itt"
+      },
+      "filters": {
+        "centre": "🏭 Udvarok",
+        "glass": "🍾 Üveg",
+        "bat": "🔋 Elemek"
+      }
+    },
+    "de": {
+      "tagline": "wohin mit dem Recycling",
+      "singular": "Sammelstelle",
+      "fields": {
+        "recycling_type": "Art",
+        "recycling:paper": "Papier",
+        "recycling:plastic": "Kunststoff",
+        "recycling:plastic_bottles": "Plastikflaschen",
+        "recycling:glass_bottles": "Glasflaschen",
+        "recycling:glass": "Glas",
+        "recycling:cans": "Dosen",
+        "recycling:clothes": "Kleidung",
+        "recycling:batteries": "Batterien",
+        "recycling:small_appliances": "Elektrokleingeräte",
+        "opening_hours": "Öffnungszeiten",
+        "operator": "Betreiber"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "container": "Container",
+        "centre": "Wertstoffhof"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "full": "🗑️ Voll",
+        "gone": "❌ Gibt es nicht mehr"
+      },
+      "filters": {
+        "centre": "🏭 Wertstoffhöfe",
+        "glass": "🍾 Glas",
+        "bat": "🔋 Batterien"
+      }
+    },
+    "fr": {
+      "tagline": "où recycler",
+      "singular": "Point de recyclage",
+      "fields": {
+        "recycling_type": "Type",
+        "recycling:paper": "Papier",
+        "recycling:plastic": "Plastique",
+        "recycling:plastic_bottles": "Bouteilles plastique",
+        "recycling:glass_bottles": "Bouteilles en verre",
+        "recycling:glass": "Verre",
+        "recycling:cans": "Canettes",
+        "recycling:clothes": "Vêtements",
+        "recycling:batteries": "Piles",
+        "recycling:small_appliances": "Petit électroménager",
+        "opening_hours": "Horaires",
+        "operator": "Exploitant"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "container": "conteneur",
+        "centre": "déchèterie"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "full": "🗑️ Plein",
+        "gone": "❌ N’existe plus"
+      },
+      "filters": {
+        "centre": "🏭 Déchèteries",
+        "glass": "🍾 Verre",
+        "bat": "🔋 Piles"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde arunc asta?",
+      "lead": "Containere și centre de colectare din România, așa cum sunt marcate în OpenStreetMap.",
+      "cards": [
+        [
+          "🔋",
+          "Filtre",
+          "Centre de colectare, sticle, baterii."
+        ],
+        [
+          "🗑️",
+          "Container plin?",
+          "Raportezi dintr-o apăsare, ca următorul să știe."
+        ]
+      ],
+      "faq": [
+        [
+          "Ce primește fiecare punct?",
+          "Doar ce e marcat în OpenStreetMap; lipsa unui material nu înseamnă sigur că nu e primit. Vezi eticheta de la fața locului."
+        ],
+        [
+          "Lista e completă?",
+          "Nu. Multe puncte pot lipsi sau să fi fost mutate."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where does this go?",
+      "lead": "Recycling containers and centres in Romania, as tagged in OpenStreetMap.",
+      "cards": [
+        [
+          "🔋",
+          "Filters",
+          "Recycling centres, glass bottles, batteries."
+        ],
+        [
+          "🗑️",
+          "Container full?",
+          "Report with one tap so the next person knows."
+        ]
+      ],
+      "faq": [
+        [
+          "What does each point accept?",
+          "Only what is tagged; a missing material does not prove it is refused. Check the label on site."
+        ],
+        [
+          "Is the list complete?",
+          "No. Many points may be missing or moved."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Ezt hova dobjam?",
+      "lead": "Romániai szelektív gyűjtőpontok és udvarok az OpenStreetMap szerint.",
+      "cards": [
+        [
+          "🔋",
+          "Szűrők",
+          "Hulladékudvarok, üveg, elemek."
+        ],
+        [
+          "🗑️",
+          "Tele a konténer?",
+          "Egy koppintással jelezheted."
+        ]
+      ],
+      "faq": [
+        [
+          "Mit vesznek át?",
+          "Csak a jelölt anyagokat látod; a helyszíni feliratot nézd meg."
+        ],
+        [
+          "Teljes a lista?",
+          "Nem. Sok pont hiányozhat vagy elköltözhetett."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wohin damit?",
+      "lead": "Sammelcontainer und Wertstoffhöfe in Rumänien laut OpenStreetMap.",
+      "cards": [
+        [
+          "🔋",
+          "Filter",
+          "Wertstoffhöfe, Glas, Batterien."
+        ],
+        [
+          "🗑️",
+          "Container voll?",
+          "Mit einem Tipp melden."
+        ]
+      ],
+      "faq": [
+        [
+          "Was wird angenommen?",
+          "Nur Eingetragenes wird gezeigt; Schild vor Ort beachten."
+        ],
+        [
+          "Ist die Liste vollständig?",
+          "Nein. Viele Stellen können fehlen oder verlegt sein."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où jeter ceci ?",
+      "lead": "Conteneurs et déchèteries de Roumanie selon OpenStreetMap.",
+      "cards": [
+        [
+          "🔋",
+          "Filtres",
+          "Déchèteries, verre, piles."
+        ],
+        [
+          "🗑️",
+          "Conteneur plein ?",
+          "Signalez-le d’un geste."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’accepte chaque point ?",
+          "Seuls les matériaux renseignés apparaissent ; lisez l’étiquette sur place."
+        ],
+        [
+          "La liste est-elle complète ?",
+          "Non. Des points peuvent manquer ou avoir été déplacés."
+        ]
+      ]
+    }
+  }
+}
