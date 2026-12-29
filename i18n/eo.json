@@ -1,0 +1,61 @@
+{
+ "tagline": "kie recikli",
+ "singular": "Reciklejo",
+ "fields": {
+  "recycling_type": "Speco",
+  "recycling:paper": "Papero",
+  "recycling:plastic": "Plasto",
+  "recycling:plastic_bottles": "Plastaj boteloj",
+  "recycling:glass_bottles": "Vitraj boteloj",
+  "recycling:glass": "Vitro",
+  "recycling:cans": "Ladskatoletoj",
+  "recycling:clothes": "Vestoj",
+  "recycling:batteries": "Baterioj",
+  "recycling:small_appliances": "Malgrandaj aparatoj",
+  "opening_hours": "Horaro",
+  "operator": "Funkciiganto"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "full": "🗑️ Plena",
+  "gone": "❌ Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Kien iras ĉi tio?",
+  "lead": "Ujoj kaj centroj por reciklado en Rumanio, kiel markite en OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtriloj",
+    "Reciklaj centroj, vitraj boteloj, baterioj."
+   ],
+   [
+    "🗑️",
+    "Ĉu la ujo plenas?",
+    "Raportu per unu tuŝo, por ke la sekva homo sciu."
+   ]
+  ],
+  "faq": [
+   [
+    "Kion akceptas ĉiu punkto?",
+    "Nur tio markita estas konata; se materialo mankas, tio ne pruvas, ke ĝi estas rifuzata. Kontrolu la etikedon surloke."
+   ],
+   [
+    "Ĉu la listo estas kompleta?",
+    "Ne. Multaj punktoj povas manki aŭ esti movitaj."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "container": "ujo",
+  "centre": "recikla centro"
+ },
+ "filters": {
+  "centre": "🏭 Centroj",
+  "glass": "🍾 Vitraj boteloj",
+  "bat": "🔋 Baterioj"
+ }
+}

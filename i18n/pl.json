@@ -1,0 +1,61 @@
+{
+ "tagline": "gdzie oddać do recyklingu",
+ "singular": "Punkt recyklingu",
+ "fields": {
+  "recycling_type": "Typ",
+  "recycling:paper": "Papier",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Butelki plastikowe",
+  "recycling:glass_bottles": "Butelki szklane",
+  "recycling:glass": "Szkło",
+  "recycling:cans": "Puszki",
+  "recycling:clothes": "Ubrania",
+  "recycling:batteries": "Baterie",
+  "recycling:small_appliances": "Drobne AGD",
+  "opening_hours": "Godziny",
+  "operator": "Zarządca"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "full": "🗑️ Pełny",
+  "gone": "❌ Już nie istnieje"
+ },
+ "landing": {
+  "headline": "Gdzie to wyrzucić?",
+  "lead": "Pojemniki i punkty recyklingu w Rumunii, tak jak oznaczono je w OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtry",
+    "Punkty zbiórki, butelki szklane, baterie."
+   ],
+   [
+    "🗑️",
+    "Pełny pojemnik?",
+    "Zgłoś jednym dotknięciem, żeby następna osoba wiedziała."
+   ]
+  ],
+  "faq": [
+   [
+    "Co przyjmuje każdy punkt?",
+    "Tylko to, co oznaczono; brak materiału nie dowodzi, że nie jest przyjmowany. Sprawdź etykietę na miejscu."
+   ],
+   [
+    "Czy lista jest kompletna?",
+    "Nie. Wielu punktów może brakować lub mogły zostać przeniesione."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "container": "pojemnik",
+  "centre": "punkt zbiórki"
+ },
+ "filters": {
+  "centre": "🏭 Punkty zbiórki",
+  "glass": "🍾 Szklane butelki",
+  "bat": "🔋 Baterie"
+ }
+}

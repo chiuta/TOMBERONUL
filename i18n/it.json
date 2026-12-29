@@ -1,0 +1,61 @@
+{
+ "tagline": "dove riciclare",
+ "singular": "Punto di riciclo",
+ "fields": {
+  "recycling_type": "Tipo",
+  "recycling:paper": "Carta",
+  "recycling:plastic": "Plastica",
+  "recycling:plastic_bottles": "Bottiglie di plastica",
+  "recycling:glass_bottles": "Bottiglie di vetro",
+  "recycling:glass": "Vetro",
+  "recycling:cans": "Lattine",
+  "recycling:clothes": "Vestiti",
+  "recycling:batteries": "Pile",
+  "recycling:small_appliances": "Piccoli elettrodomestici",
+  "opening_hours": "Orari",
+  "operator": "Gestore"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "full": "🗑️ Pieno",
+  "gone": "❌ Non c’è più"
+ },
+ "landing": {
+  "headline": "Dove lo butto?",
+  "lead": "Cassonetti e centri di riciclo in Romania, come indicati in OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtri",
+    "Centri di riciclo, bottiglie di vetro, pile."
+   ],
+   [
+    "🗑️",
+    "Cassonetto pieno?",
+    "Segnalalo con un tocco, così chi arriva dopo lo sa."
+   ]
+  ],
+  "faq": [
+   [
+    "Cosa accetta ogni punto?",
+    "Solo ciò che è indicato; un materiale non elencato non è per forza rifiutato. Controlla l’etichetta sul posto."
+   ],
+   [
+    "L’elenco è completo?",
+    "No. Molti punti possono mancare o essere stati spostati."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "container": "cassonetto",
+  "centre": "centro di riciclo"
+ },
+ "filters": {
+  "centre": "🏭 Centri",
+  "glass": "🍾 Bottiglie di vetro",
+  "bat": "🔋 Pile"
+ }
+}

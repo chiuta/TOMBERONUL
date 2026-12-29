@@ -1,0 +1,61 @@
+{
+ "tagline": "onde reciclar",
+ "singular": "Ponto de reciclagem",
+ "fields": {
+  "recycling_type": "Tipo",
+  "recycling:paper": "Papel",
+  "recycling:plastic": "Plástico",
+  "recycling:plastic_bottles": "Garrafas de plástico",
+  "recycling:glass_bottles": "Garrafas de vidro",
+  "recycling:glass": "Vidro",
+  "recycling:cans": "Latas",
+  "recycling:clothes": "Roupa",
+  "recycling:batteries": "Pilhas",
+  "recycling:small_appliances": "Pequenos eletrodomésticos",
+  "opening_hours": "Horário",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ A funcionar",
+  "full": "🗑️ Cheio",
+  "gone": "❌ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde é que isto vai?",
+  "lead": "Ecopontos e centros de reciclagem na Roménia, tal como marcados no OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtros",
+    "Centros de reciclagem, garrafas de vidro, pilhas."
+   ],
+   [
+    "🗑️",
+    "Contentor cheio?",
+    "Reporta com um toque para a próxima pessoa saber."
+   ]
+  ],
+  "faq": [
+   [
+    "O que aceita cada ponto?",
+    "Só o que está marcado; a falta de um material não prova que seja recusado. Vê o rótulo no local."
+   ],
+   [
+    "A lista está completa?",
+    "Não. Muitos pontos podem faltar ou ter mudado de sítio."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "container": "contentor",
+  "centre": "centro de reciclagem"
+ },
+ "filters": {
+  "centre": "🏭 Centros",
+  "glass": "🍾 Garrafas",
+  "bat": "🔋 Pilhas"
+ }
+}

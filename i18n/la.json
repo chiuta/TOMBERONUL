@@ -1,0 +1,61 @@
+{
+ "tagline": "ubi res redintegrandas deponas",
+ "singular": "Punctum redintegrationis",
+ "fields": {
+  "recycling_type": "Genus",
+  "recycling:paper": "Charta",
+  "recycling:plastic": "Materia plastica",
+  "recycling:plastic_bottles": "Ampullae plasticae",
+  "recycling:glass_bottles": "Ampullae vitreae",
+  "recycling:glass": "Vitrum",
+  "recycling:cans": "Pyxides metallicae",
+  "recycling:clothes": "Vestes",
+  "recycling:batteries": "Pilae electricae",
+  "recycling:small_appliances": "Parva instrumenta electrica",
+  "opening_hours": "Horae",
+  "operator": "Curator"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "full": "🗑️ Plenum",
+  "gone": "❌ Non iam exstat"
+ },
+ "landing": {
+  "headline": "Quo hoc abiciam?",
+  "lead": "Receptacula et sedes redintegrationis in Romania, ut in OpenStreetMap notantur.",
+  "cards": [
+   [
+    "🔋",
+    "Cribra",
+    "Sedes redintegrationis, ampullae vitreae, pilae."
+   ],
+   [
+    "🗑️",
+    "Receptaculum plenum?",
+    "Uno tactu nuntia ut proximus sciat."
+   ]
+  ],
+  "faq": [
+   [
+    "Quid quodque punctum accipit?",
+    "Tantum quod notatum est; materia absens non probat eam recusari. Titulum in loco inspice."
+   ],
+   [
+    "Estne index completus?",
+    "Minime. Multa puncta deesse aut mota esse possunt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "container": "receptaculum",
+  "centre": "sedes redintegrationis"
+ },
+ "filters": {
+  "centre": "🏭 Sedes",
+  "glass": "🍾 Ampullae",
+  "bat": "🔋 Pilae"
+ }
+}

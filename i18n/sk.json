@@ -1,0 +1,61 @@
+{
+ "tagline": "kam na recykláciu",
+ "singular": "Zberné miesto",
+ "fields": {
+  "recycling_type": "Typ",
+  "recycling:paper": "Papier",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastové fľaše",
+  "recycling:glass_bottles": "Sklenené fľaše",
+  "recycling:glass": "Sklo",
+  "recycling:cans": "Plechovky",
+  "recycling:clothes": "Oblečenie",
+  "recycling:batteries": "Batérie",
+  "recycling:small_appliances": "Malé spotrebiče",
+  "opening_hours": "Otváracie hodiny",
+  "operator": "Správca"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "full": "🗑️ Plné",
+  "gone": "❌ Už tam nie je"
+ },
+ "landing": {
+  "headline": "Kam s tým?",
+  "lead": "Kontajnery na triedený odpad a zberné dvory v Rumunsku tak, ako sú označené v OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtre",
+    "Zberné dvory, sklenené fľaše, batérie."
+   ],
+   [
+    "🗑️",
+    "Plný kontajner?",
+    "Nahlás to jedným ťuknutím, nech to ďalší vie."
+   ]
+  ],
+  "faq": [
+   [
+    "Čo ktoré miesto prijíma?",
+    "Len to, čo je označené; ak materiál chýba, neznamená to, že ho neberú. Pozri si nálepku na mieste."
+   ],
+   [
+    "Je zoznam úplný?",
+    "Nie. Mnohé miesta môžu chýbať alebo byť presunuté."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "container": "kontajner",
+  "centre": "zberný dvor"
+ },
+ "filters": {
+  "centre": "🏭 Zberné dvory",
+  "glass": "🍾 Sklenené fľaše",
+  "bat": "🔋 Batérie"
+ }
+}

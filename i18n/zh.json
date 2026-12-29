@@ -1,0 +1,61 @@
+{
+ "tagline": "回收去哪儿",
+ "singular": "回收点",
+ "fields": {
+  "recycling_type": "类型",
+  "recycling:paper": "纸张",
+  "recycling:plastic": "塑料",
+  "recycling:plastic_bottles": "塑料瓶",
+  "recycling:glass_bottles": "玻璃瓶",
+  "recycling:glass": "玻璃",
+  "recycling:cans": "易拉罐",
+  "recycling:clothes": "衣物",
+  "recycling:batteries": "电池",
+  "recycling:small_appliances": "小家电",
+  "opening_hours": "开放时间",
+  "operator": "管理方"
+ },
+ "reports": {
+  "ok": "✅ 正常",
+  "full": "🗑️ 已满",
+  "gone": "❌ 已不存在"
+ },
+ "landing": {
+  "headline": "这个该扔哪儿？",
+  "lead": "罗马尼亚的回收箱和回收中心（按 OpenStreetMap 标注）。",
+  "cards": [
+   [
+    "🔋",
+    "筛选",
+    "回收中心、玻璃瓶、电池。"
+   ],
+   [
+    "🗑️",
+    "回收箱满了？",
+    "一键报告，让下一个人知道。"
+   ]
+  ],
+  "faq": [
+   [
+    "每个点接收什么？",
+    "只显示已标注的种类；没列出某种材料并不代表一定不收。请查看现场标识。"
+   ],
+   [
+    "列表完整吗？",
+    "不完整。很多点可能缺失或已迁移。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "container": "回收箱",
+  "centre": "回收中心"
+ },
+ "filters": {
+  "centre": "🏭 中心",
+  "glass": "🍾 玻璃瓶",
+  "bat": "🔋 电池"
+ }
+}

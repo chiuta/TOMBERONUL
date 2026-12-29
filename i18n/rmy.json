@@ -1,0 +1,61 @@
+{
+ "tagline": "kaj te reciklisares",
+ "singular": "Reciklisarimasqo than",
+ "fields": {
+  "recycling_type": "Tipo",
+  "recycling:paper": "Lil",
+  "recycling:plastic": "Plàstiko",
+  "recycling:plastic_bottles": "Plàstikosqe śiśe",
+  "recycling:glass_bottles": "Stiklaqe śiśe",
+  "recycling:glass": "Stikla",
+  "recycling:cans": "Kutǐe metaloθar",
+  "recycling:clothes": "Śeja",
+  "recycling:batteries": "Baterìe",
+  "recycling:small_appliances": "Tikne elektrikane bută",
+  "opening_hours": "Programo",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "full": "🗑️ Pherdo",
+  "gone": "❌ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj ʒal kadava?",
+  "lead": "Reciklisarimasqe kontejnerur thaj centrur ande Rumùnia, sar si markome ande OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtrur",
+    "Reciklisarimasqe centrur, stiklaqe śiśe, baterìe."
+   ],
+   [
+    "🗑️",
+    "Pherdo kontejneri?",
+    "Phen jekhe pićimnaça, kaj o aver manuś te ʒanel."
+   ]
+  ],
+  "faq": [
+   [
+    "So lel svako than?",
+    "Numa so si markome; te falil jekh materiàlo, na phenel ćaćes kaj na len les. Dikh so si ramome po than."
+   ],
+   [
+    "I lìsta si pherdi?",
+    "Na. But thana śaj te falin vaj te aven cirdine."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "container": "kontejneri",
+  "centre": "reciklisarimasqo centro"
+ },
+ "filters": {
+  "centre": "🏭 Centrur",
+  "glass": "🍾 Śiśe",
+  "bat": "🔋 Baterìe"
+ }
+}

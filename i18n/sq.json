@@ -1,0 +1,61 @@
+{
+ "tagline": "ku të riciklosh",
+ "singular": "Pikë riciklimi",
+ "fields": {
+  "recycling_type": "Lloji",
+  "recycling:paper": "Letër",
+  "recycling:plastic": "Plastikë",
+  "recycling:plastic_bottles": "Shishe plastike",
+  "recycling:glass_bottles": "Shishe qelqi",
+  "recycling:glass": "Qelq",
+  "recycling:cans": "Kanaçe",
+  "recycling:clothes": "Rroba",
+  "recycling:batteries": "Bateri",
+  "recycling:small_appliances": "Pajisje të vogla elektrike",
+  "opening_hours": "Orari",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Funksionon",
+  "full": "🗑️ Plot",
+  "gone": "❌ S'është më aty"
+ },
+ "landing": {
+  "headline": "Ku shkon kjo?",
+  "lead": "Kontejnerë dhe qendra riciklimi në Rumani, siç janë shënuar në OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtra",
+    "Qendra riciklimi, shishe qelqi, bateri."
+   ],
+   [
+    "🗑️",
+    "Kontejner plot?",
+    "Raporto me një prekje, që ta dijë personi tjetër."
+   ]
+  ],
+  "faq": [
+   [
+    "Çfarë pranon secila pikë?",
+    "Vetëm atë që është shënuar; mungesa e një materiali nuk provon se refuzohet. Lexo etiketën në vend."
+   ],
+   [
+    "A është lista e plotë?",
+    "Jo. Shumë pika mund të mungojnë ose të jenë zhvendosur."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "container": "kontejner",
+  "centre": "qendër riciklimi"
+ },
+ "filters": {
+  "centre": "🏭 Qendra",
+  "glass": "🍾 Shishe qelqi",
+  "bat": "🔋 Bateri"
+ }
+}

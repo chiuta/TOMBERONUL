@@ -1,0 +1,61 @@
+{
+ "tagline": "kam s tříděným odpadem",
+ "singular": "Sběrné místo",
+ "fields": {
+  "recycling_type": "Typ",
+  "recycling:paper": "Papír",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastové lahve",
+  "recycling:glass_bottles": "Skleněné lahve",
+  "recycling:glass": "Sklo",
+  "recycling:cans": "Plechovky",
+  "recycling:clothes": "Textil",
+  "recycling:batteries": "Baterie",
+  "recycling:small_appliances": "Malé spotřebiče",
+  "opening_hours": "Otevírací doba",
+  "operator": "Provozovatel"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "full": "🗑️ Plno",
+  "gone": "❌ Už tu není"
+ },
+ "landing": {
+  "headline": "Kam s tím?",
+  "lead": "Kontejnery na tříděný odpad a sběrné dvory v Rumunsku podle značení v OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtry",
+    "Sběrné dvory, skleněné lahve, baterie."
+   ],
+   [
+    "🗑️",
+    "Plný kontejner?",
+    "Nahlaste to jedním klepnutím, ať to ví i další."
+   ]
+  ],
+  "faq": [
+   [
+    "Co které místo přijímá?",
+    "Uvedeno je jen to, co je vyznačeno; chybějící materiál nedokazuje, že ho neberou. Zkontrolujte štítek na místě."
+   ],
+   [
+    "Je seznam úplný?",
+    "Ne. Mnoho míst může chybět nebo být přemístěno."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "container": "kontejner",
+  "centre": "sběrný dvůr"
+ },
+ "filters": {
+  "centre": "🏭 Sběrné dvory",
+  "glass": "🍾 Skleněné lahve",
+  "bat": "🔋 Baterie"
+ }
+}

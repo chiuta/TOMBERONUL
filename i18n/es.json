@@ -1,0 +1,61 @@
+{
+ "tagline": "dónde reciclar",
+ "singular": "Punto de reciclaje",
+ "fields": {
+  "recycling_type": "Tipo",
+  "recycling:paper": "Papel",
+  "recycling:plastic": "Plástico",
+  "recycling:plastic_bottles": "Botellas de plástico",
+  "recycling:glass_bottles": "Botellas de vidrio",
+  "recycling:glass": "Vidrio",
+  "recycling:cans": "Latas",
+  "recycling:clothes": "Ropa",
+  "recycling:batteries": "Pilas",
+  "recycling:small_appliances": "Pequeños electrodomésticos",
+  "opening_hours": "Horario",
+  "operator": "Gestor"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "full": "🗑️ Lleno",
+  "gone": "❌ Ya no existe"
+ },
+ "landing": {
+  "headline": "¿Dónde tiro esto?",
+  "lead": "Contenedores y centros de reciclaje de Rumanía, según las etiquetas de OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtros",
+    "Puntos limpios, botellas de vidrio, pilas."
+   ],
+   [
+    "🗑️",
+    "¿Contenedor lleno?",
+    "Informa con un toque para que lo sepa el siguiente."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Qué admite cada punto?",
+    "Solo consta lo etiquetado; que falte un material no demuestra que se rechace. Mira la etiqueta en el sitio."
+   ],
+   [
+    "¿La lista está completa?",
+    "No. Muchos puntos pueden faltar o haberse trasladado."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "container": "contenedor",
+  "centre": "centro de reciclaje"
+ },
+ "filters": {
+  "centre": "🏭 Centros",
+  "glass": "🍾 Vidrio",
+  "bat": "🔋 Pilas"
+ }
+}

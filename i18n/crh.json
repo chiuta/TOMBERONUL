@@ -1,0 +1,61 @@
+{
+ "tagline": "qayta işlevge qayda bermeli",
+ "singular": "Qayta işlev noqtası",
+ "fields": {
+  "recycling_type": "Çeşit",
+  "recycling:paper": "Kâğıt",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Plastik şişeler",
+  "recycling:glass_bottles": "Cam şişeler",
+  "recycling:glass": "Cam",
+  "recycling:cans": "Teneke qutular",
+  "recycling:clothes": "Urbalar",
+  "recycling:batteries": "Batareyalar",
+  "recycling:small_appliances": "Ufaq ev cihazları",
+  "opening_hours": "İş saatları",
+  "operator": "İşletici"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "full": "🗑️ Tolu",
+  "gone": "❌ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Bunı qayda atayım?",
+  "lead": "Romaniyada qayta işlev konteynerleri ve merkezleri, OpenStreetMap'te belgilengeni kibi.",
+  "cards": [
+   [
+    "🔋",
+    "Süzgüçler",
+    "Qayta işlev merkezleri, cam şişeler, batareyalar."
+   ],
+   [
+    "🗑️",
+    "Konteyner tolumı?",
+    "Soñraki adam bilsin dep bir basuvnen bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Er noqta nelerni qabul ete?",
+    "Tek belgilengenini; materialnıñ olmaması onıñ qabul etilmegenini isbatlamay. Yerindeki yazığa baq."
+   ],
+   [
+    "Cedvel tolumı?",
+    "Yoq. Çoq noqta eksik yaki köçürilgen olmaq mümkün."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "container": "konteyner",
+  "centre": "qayta işlev merkezi"
+ },
+ "filters": {
+  "centre": "🏭 Merkezler",
+  "glass": "🍾 Cam şişeler",
+  "bat": "🔋 Batareyalar"
+ }
+}

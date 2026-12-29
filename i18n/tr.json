@@ -1,0 +1,61 @@
+{
+ "tagline": "nerede geri dönüştürülür",
+ "singular": "Geri dönüşüm noktası",
+ "fields": {
+  "recycling_type": "Tür",
+  "recycling:paper": "Kâğıt",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Plastik şişe",
+  "recycling:glass_bottles": "Cam şişe",
+  "recycling:glass": "Cam",
+  "recycling:cans": "Teneke kutu",
+  "recycling:clothes": "Giysi",
+  "recycling:batteries": "Pil",
+  "recycling:small_appliances": "Küçük ev aletleri",
+  "opening_hours": "Saatler",
+  "operator": "İşletmeci"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "full": "🗑️ Dolu",
+  "gone": "❌ Artık yok"
+ },
+ "landing": {
+  "headline": "Bu nereye atılır?",
+  "lead": "Romanya'daki geri dönüşüm kumbaraları ve merkezleri, OpenStreetMap'te etiketlendiği gibi.",
+  "cards": [
+   [
+    "🔋",
+    "Filtreler",
+    "Geri dönüşüm merkezleri, cam şişe, pil."
+   ],
+   [
+    "🗑️",
+    "Kumbara dolu mu?",
+    "Sonraki kişi bilsin diye tek dokunuşla bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Her nokta neleri kabul ediyor?",
+    "Yalnızca etiketlenenler; bir malzemenin yazmaması reddedildiğini kanıtlamaz. Yerindeki etikete bak."
+   ],
+   [
+    "Liste tam mı?",
+    "Hayır. Birçok nokta eksik ya da taşınmış olabilir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "container": "kumbara",
+  "centre": "geri dönüşüm merkezi"
+ },
+ "filters": {
+  "centre": "🏭 Merkezler",
+  "glass": "🍾 Cam şişe",
+  "bat": "🔋 Pil"
+ }
+}

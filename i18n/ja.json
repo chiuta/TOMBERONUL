@@ -1,0 +1,61 @@
+{
+ "tagline": "リサイクルの持ち込み先",
+ "singular": "回収場所",
+ "fields": {
+  "recycling_type": "種類",
+  "recycling:paper": "紙",
+  "recycling:plastic": "プラスチック",
+  "recycling:plastic_bottles": "ペットボトル",
+  "recycling:glass_bottles": "ガラスびん",
+  "recycling:glass": "ガラス",
+  "recycling:cans": "缶",
+  "recycling:clothes": "衣類",
+  "recycling:batteries": "電池",
+  "recycling:small_appliances": "小型家電",
+  "opening_hours": "利用時間",
+  "operator": "管理者"
+ },
+ "reports": {
+  "ok": "✅ 利用できる",
+  "full": "🗑️ 満杯",
+  "gone": "❌ もうない"
+ },
+ "landing": {
+  "headline": "これはどこに出す？",
+  "lead": "OpenStreetMapに登録されたルーマニアの資源回収コンテナと回収センター。",
+  "cards": [
+   [
+    "🔋",
+    "絞り込み",
+    "回収センター、ガラスびん、電池。"
+   ],
+   [
+    "🗑️",
+    "コンテナが満杯？",
+    "ワンタップで報告して、次の人に知らせましょう。"
+   ]
+  ],
+  "faq": [
+   [
+    "各場所は何を受け付けますか？",
+    "分かるのは登録されている品目だけです。記載がなくても受け付けないとは限りません。現地の表示を確認してください。"
+   ],
+   [
+    "一覧はすべて網羅していますか？",
+    "いいえ。多くの場所が未登録だったり、移設されていたりする可能性があります。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "はい",
+  "no": "いいえ",
+  "limited": "一部",
+  "container": "コンテナ",
+  "centre": "回収センター"
+ },
+ "filters": {
+  "centre": "🏭 センター",
+  "glass": "🍾 ガラスびん",
+  "bat": "🔋 電池"
+ }
+}
