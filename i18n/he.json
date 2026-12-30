@@ -1,0 +1,61 @@
+{
+ "tagline": "איפה ממחזרים",
+ "singular": "נקודת מחזור",
+ "fields": {
+  "recycling_type": "סוג",
+  "recycling:paper": "נייר",
+  "recycling:plastic": "פלסטיק",
+  "recycling:plastic_bottles": "בקבוקי פלסטיק",
+  "recycling:glass_bottles": "בקבוקי זכוכית",
+  "recycling:glass": "זכוכית",
+  "recycling:cans": "פחיות",
+  "recycling:clothes": "בגדים",
+  "recycling:batteries": "סוללות",
+  "recycling:small_appliances": "מכשירי חשמל קטנים",
+  "opening_hours": "שעות",
+  "operator": "מפעיל"
+ },
+ "reports": {
+  "ok": "✅ פעיל",
+  "full": "🗑️ מלא",
+  "gone": "❌ כבר לא שם"
+ },
+ "landing": {
+  "headline": "לאן זה הולך?",
+  "lead": "מכלים ומרכזי מחזור ברומניה, לפי התיוג ב-OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "מסננים",
+    "מרכזי מחזור, בקבוקי זכוכית, סוללות."
+   ],
+   [
+    "🗑️",
+    "המכל מלא?",
+    "דווחו בהקשה אחת כדי שהבא בתור ידע."
+   ]
+  ],
+  "faq": [
+   [
+    "מה כל נקודה מקבלת?",
+    "רק מה שתויג; חומר שלא מופיע לא בהכרח נדחה. בדקו את השילוט במקום."
+   ],
+   [
+    "האם הרשימה מלאה?",
+    "לא. ייתכן שנקודות רבות חסרות או הוזזו."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "כן",
+  "no": "לא",
+  "limited": "מוגבל",
+  "container": "מכל",
+  "centre": "מרכז מחזור"
+ },
+ "filters": {
+  "centre": "🏭 מרכזים",
+  "glass": "🍾 בקבוקי זכוכית",
+  "bat": "🔋 סוללות"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "urejeleze wapi",
+ "singular": "Kituo cha urejelezaji",
+ "fields": {
+  "recycling_type": "Aina",
+  "recycling:paper": "Karatasi",
+  "recycling:plastic": "Plastiki",
+  "recycling:plastic_bottles": "Chupa za plastiki",
+  "recycling:glass_bottles": "Chupa za glasi",
+  "recycling:glass": "Glasi",
+  "recycling:cans": "Makopo",
+  "recycling:clothes": "Nguo",
+  "recycling:batteries": "Betri",
+  "recycling:small_appliances": "Vifaa vidogo vya umeme",
+  "opening_hours": "Saa za kazi",
+  "operator": "Mwendeshaji"
+ },
+ "reports": {
+  "ok": "✅ Inafanya kazi",
+  "full": "🗑️ Kimejaa",
+  "gone": "❌ Halipo tena"
+ },
+ "landing": {
+  "headline": "Hiki kinaenda wapi?",
+  "lead": "Vyombo na vituo vya urejelezaji nchini Romania, kama vilivyowekwa katika OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Vichujio",
+    "Vituo vya urejelezaji, chupa za glasi, betri."
+   ],
+   [
+    "🗑️",
+    "Chombo kimejaa?",
+    "Ripoti kwa mguso mmoja ili anayefuata ajue."
+   ]
+  ],
+  "faq": [
+   [
+    "Kila kituo kinapokea nini?",
+    "Kilichowekwa tu; kukosekana kwa nyenzo hakuthibitishi kwamba inakataliwa. Soma bango hapo mahali."
+   ],
+   [
+    "Je, orodha ni kamili?",
+    "Hapana. Vituo vingi huenda vinakosekana au vimehamishwa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "container": "chombo",
+  "centre": "kituo cha urejelezaji"
+ },
+ "filters": {
+  "centre": "🏭 Vituo",
+  "glass": "🍾 Chupa za glasi",
+  "bat": "🔋 Betri"
+ }
+}
