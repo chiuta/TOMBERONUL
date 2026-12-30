@@ -1,0 +1,61 @@
+{
+ "tagline": "waar je kunt recyclen",
+ "singular": "Recyclingpunt",
+ "fields": {
+  "recycling_type": "Type",
+  "recycling:paper": "Papier",
+  "recycling:plastic": "Plastic",
+  "recycling:plastic_bottles": "Plastic flessen",
+  "recycling:glass_bottles": "Glazen flessen",
+  "recycling:glass": "Glas",
+  "recycling:cans": "Blikjes",
+  "recycling:clothes": "Kleding",
+  "recycling:batteries": "Batterijen",
+  "recycling:small_appliances": "Kleine apparaten",
+  "opening_hours": "Openingstijden",
+  "operator": "Exploitant"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "full": "🗑️ Vol",
+  "gone": "❌ Bestaat niet meer"
+ },
+ "landing": {
+  "headline": "Waar moet dit heen?",
+  "lead": "Recyclingcontainers en milieustraten in Roemenië uit OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filters",
+    "Milieustraten, glazen flessen, batterijen."
+   ],
+   [
+    "🗑️",
+    "Container vol?",
+    "Meld het met één tik, zodat de volgende het weet."
+   ]
+  ],
+  "faq": [
+   [
+    "Wat neemt elk punt aan?",
+    "Alleen wat vastgelegd is; een ontbrekend materiaal betekent niet dat het geweigerd wordt. Lees het ter plaatse."
+   ],
+   [
+    "Is de lijst compleet?",
+    "Nee. Veel punten kunnen ontbreken of verplaatst zijn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "container": "container",
+  "centre": "milieustraat"
+ },
+ "filters": {
+  "centre": "🏭 Milieustraten",
+  "glass": "🍾 Glazen flessen",
+  "bat": "🔋 Batterijen"
+ }
+}

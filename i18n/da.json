@@ -1,0 +1,61 @@
+{
+ "tagline": "hvor man kan aflevere til genbrug",
+ "singular": "Genbrugspunkt",
+ "fields": {
+  "recycling_type": "Type",
+  "recycling:paper": "Papir",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastflasker",
+  "recycling:glass_bottles": "Glasflasker",
+  "recycling:glass": "Glas",
+  "recycling:cans": "Dåser",
+  "recycling:clothes": "Tøj",
+  "recycling:batteries": "Batterier",
+  "recycling:small_appliances": "Småt elektronik",
+  "opening_hours": "Åbningstider",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "full": "🗑️ Fuld",
+  "gone": "❌ Findes ikke længere"
+ },
+ "landing": {
+  "headline": "Hvor skal det hen?",
+  "lead": "Genbrugscontainere og genbrugsstationer i Rumænien, som registreret i OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtre",
+    "Genbrugsstationer, glasflasker, batterier."
+   ],
+   [
+    "🗑️",
+    "Fuld container?",
+    "Indberet med ét tryk, så den næste ved det."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvad modtager hvert sted?",
+    "Kun det registrerede; et manglende materiale betyder ikke, at det afvises. Se skiltningen på stedet."
+   ],
+   [
+    "Er listen komplet?",
+    "Nej. Mange punkter kan mangle eller være flyttet."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "container": "container",
+  "centre": "genbrugsstation"
+ },
+ "filters": {
+  "centre": "🏭 Stationer",
+  "glass": "🍾 Glasflasker",
+  "bat": "🔋 Batterier"
+ }
+}

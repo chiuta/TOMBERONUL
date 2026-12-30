@@ -1,0 +1,61 @@
+{
+ "tagline": "kur nodot atkritumus",
+ "singular": "Šķirošanas punkts",
+ "fields": {
+  "recycling_type": "Tips",
+  "recycling:paper": "Papīrs",
+  "recycling:plastic": "Plastmasa",
+  "recycling:plastic_bottles": "Plastmasas pudeles",
+  "recycling:glass_bottles": "Stikla pudeles",
+  "recycling:glass": "Stikls",
+  "recycling:cans": "Skārdenes",
+  "recycling:clothes": "Apģērbs",
+  "recycling:batteries": "Baterijas",
+  "recycling:small_appliances": "Sīkā elektrotehnika",
+  "opening_hours": "Darba laiks",
+  "operator": "Apsaimniekotājs"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "full": "🗑️ Pilns",
+  "gone": "❌ Vairs nepastāv"
+ },
+ "landing": {
+  "headline": "Kur to likt?",
+  "lead": "Šķirošanas konteineri un laukumi Rumānijā pēc OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtri",
+    "Šķirošanas laukumi, stikla pudeles, baterijas."
+   ],
+   [
+    "🗑️",
+    "Konteiners pilns?",
+    "Ziņo ar vienu pieskārienu, lai nākamais zinātu."
+   ]
+  ],
+  "faq": [
+   [
+    "Ko pieņem katrs punkts?",
+    "Tikai to, kas atzīmēts; ja materiāla nav, tas nenozīmē atteikumu. Skaties norādi uz vietas."
+   ],
+   [
+    "Vai saraksts ir pilnīgs?",
+    "Nē. Daudzi punkti var trūkt vai būt pārvietoti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "container": "konteiners",
+  "centre": "šķirošanas laukums"
+ },
+ "filters": {
+  "centre": "🏭 Laukumi",
+  "glass": "🍾 Stikla pudeles",
+  "bat": "🔋 Baterijas"
+ }
+}

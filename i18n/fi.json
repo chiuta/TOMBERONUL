@@ -1,0 +1,61 @@
+{
+ "tagline": "minne kierrättää",
+ "singular": "Kierrätyspiste",
+ "fields": {
+  "recycling_type": "Tyyppi",
+  "recycling:paper": "Paperi",
+  "recycling:plastic": "Muovi",
+  "recycling:plastic_bottles": "Muovipullot",
+  "recycling:glass_bottles": "Lasipullot",
+  "recycling:glass": "Lasi",
+  "recycling:cans": "Tölkit",
+  "recycling:clothes": "Vaatteet",
+  "recycling:batteries": "Paristot",
+  "recycling:small_appliances": "Pienelektroniikka",
+  "opening_hours": "Aukioloajat",
+  "operator": "Ylläpitäjä"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "full": "🗑️ Täynnä",
+  "gone": "❌ Ei enää olemassa"
+ },
+ "landing": {
+  "headline": "Minne tämä kuuluu?",
+  "lead": "Romanian kierrätysastiat ja jäteasemat OpenStreetMapin mukaan.",
+  "cards": [
+   [
+    "🔋",
+    "Suodattimet",
+    "Jäteasemat, lasipullot, paristot."
+   ],
+   [
+    "🗑️",
+    "Astia täynnä?",
+    "Ilmoita yhdellä napautuksella, niin seuraava tietää."
+   ]
+  ],
+  "faq": [
+   [
+    "Mitä kukin piste ottaa vastaan?",
+    "Vain merkityt; puuttuva materiaali ei tarkoita, ettei sitä oteta. Katso paikan ohje."
+   ],
+   [
+    "Onko luettelo täydellinen?",
+    "Eivät. Monia pisteitä voi puuttua tai olla siirretty."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "container": "keräysastia",
+  "centre": "jäteasema"
+ },
+ "filters": {
+  "centre": "🏭 Jäteasemat",
+  "glass": "🍾 Lasipullot",
+  "bat": "🔋 Paristot"
+ }
+}

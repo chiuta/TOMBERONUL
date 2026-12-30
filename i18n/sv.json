@@ -1,0 +1,61 @@
+{
+ "tagline": "var man kan återvinna",
+ "singular": "Återvinningspunkt",
+ "fields": {
+  "recycling_type": "Typ",
+  "recycling:paper": "Papper",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastflaskor",
+  "recycling:glass_bottles": "Glasflaskor",
+  "recycling:glass": "Glas",
+  "recycling:cans": "Burkar",
+  "recycling:clothes": "Kläder",
+  "recycling:batteries": "Batterier",
+  "recycling:small_appliances": "Småelektronik",
+  "opening_hours": "Öppettider",
+  "operator": "Operatör"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "full": "🗑️ Full",
+  "gone": "❌ Finns inte längre"
+ },
+ "landing": {
+  "headline": "Var ska det här?",
+  "lead": "Återvinningsbehållare och återvinningscentraler i Rumänien från OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filter",
+    "Återvinningscentraler, glasflaskor, batterier."
+   ],
+   [
+    "🗑️",
+    "Full behållare?",
+    "Rapportera med ett tryck så att nästa person vet."
+   ]
+  ],
+  "faq": [
+   [
+    "Vad tar varje ställe emot?",
+    "Bara det som är angivet; att ett material saknas betyder inte att det nekas. Läs på plats."
+   ],
+   [
+    "Är listan komplett?",
+    "Nej. Många punkter kan saknas eller ha flyttats."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "container": "behållare",
+  "centre": "återvinningscentral"
+ },
+ "filters": {
+  "centre": "🏭 Centraler",
+  "glass": "🍾 Glasflaskor",
+  "bat": "🔋 Batterier"
+ }
+}

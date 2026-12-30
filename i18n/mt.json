@@ -1,0 +1,61 @@
+{
+ "tagline": "fejn tirriċikla",
+ "singular": "Punt tar-riċiklaġġ",
+ "fields": {
+  "recycling_type": "Tip",
+  "recycling:paper": "Karta",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Fliexken tal-plastik",
+  "recycling:glass_bottles": "Fliexken tal-ħġieġ",
+  "recycling:glass": "Ħġieġ",
+  "recycling:cans": "Laned",
+  "recycling:clothes": "Ħwejjeġ",
+  "recycling:batteries": "Batteriji",
+  "recycling:small_appliances": "Apparat żgħir",
+  "opening_hours": "Ħinijiet",
+  "operator": "Operatur"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "full": "🗑️ Mimli",
+  "gone": "❌ M’għadux jeżisti"
+ },
+ "landing": {
+  "headline": "Fejn imur dan?",
+  "lead": "Kontenituri u ċentri tar-riċiklaġġ fir-Rumanija, kif immarkati f’OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtri",
+    "Ċentri tar-riċiklaġġ, fliexken tal-ħġieġ, batteriji."
+   ],
+   [
+    "🗑️",
+    "Kontenitur mimli?",
+    "Irrapporta b’tektika waħda biex min jiġi warajk ikun jaf."
+   ]
+  ],
+  "faq": [
+   [
+    "X’jaċċetta kull punt?",
+    "Biss dak immarkat; materjal nieqes ma jfissirx li jiġi rrifjutat. Iċċekkja t-tikketta fuq il-post."
+   ],
+   [
+    "Il-lista kompluta?",
+    "Le. Ħafna punti jistgħu jkunu neqsin jew imċaqalqa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "container": "kontenitur",
+  "centre": "ċentru tar-riċiklaġġ"
+ },
+ "filters": {
+  "centre": "🏭 Ċentri",
+  "glass": "🍾 Fliexken tal-ħġieġ",
+  "bat": "🔋 Batteriji"
+ }
+}

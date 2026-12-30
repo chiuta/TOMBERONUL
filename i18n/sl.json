@@ -1,0 +1,61 @@
+{
+ "tagline": "kam z odpadki",
+ "singular": "Zbirna točka",
+ "fields": {
+  "recycling_type": "Vrsta",
+  "recycling:paper": "Papir",
+  "recycling:plastic": "Plastika",
+  "recycling:plastic_bottles": "Plastenke",
+  "recycling:glass_bottles": "Steklenice",
+  "recycling:glass": "Steklo",
+  "recycling:cans": "Pločevinke",
+  "recycling:clothes": "Oblačila",
+  "recycling:batteries": "Baterije",
+  "recycling:small_appliances": "Mali aparati",
+  "opening_hours": "Delovni čas",
+  "operator": "Upravljavec"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "full": "🗑️ Polno",
+  "gone": "❌ Ne obstaja več"
+ },
+ "landing": {
+  "headline": "Kam sodi to?",
+  "lead": "Zbiralniki in zbirni centri v Romuniji po OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtri",
+    "Zbirni centri, steklenice, baterije."
+   ],
+   [
+    "🗑️",
+    "Poln zabojnik?",
+    "Sporočite z enim dotikom, da bo naslednji vedel."
+   ]
+  ],
+  "faq": [
+   [
+    "Kaj sprejema posamezna točka?",
+    "Le označeno; manjkajoči material ne pomeni, da ga zavračajo. Preverite napis na mestu."
+   ],
+   [
+    "Je seznam popoln?",
+    "Ne. Mnogo točk lahko manjka ali je prestavljenih."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "container": "zabojnik",
+  "centre": "zbirni center"
+ },
+ "filters": {
+  "centre": "🏭 Centri",
+  "glass": "🍾 Steklenice",
+  "bat": "🔋 Baterije"
+ }
+}

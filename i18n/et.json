@@ -1,0 +1,61 @@
+{
+ "tagline": "kuhu jäätmeid viia",
+ "singular": "Kogumispunkt",
+ "fields": {
+  "recycling_type": "Tüüp",
+  "recycling:paper": "Paber",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastpudelid",
+  "recycling:glass_bottles": "Klaaspudelid",
+  "recycling:glass": "Klaas",
+  "recycling:cans": "Purgid",
+  "recycling:clothes": "Riided",
+  "recycling:batteries": "Patareid",
+  "recycling:small_appliances": "Väikeelektroonika",
+  "opening_hours": "Lahtiolekuajad",
+  "operator": "Haldaja"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "full": "🗑️ Täis",
+  "gone": "❌ Pole enam olemas"
+ },
+ "landing": {
+  "headline": "Kuhu see läheb?",
+  "lead": "Rumeenia jäätmekonteinerid ja jäätmejaamad OpenStreetMapi järgi.",
+  "cards": [
+   [
+    "🔋",
+    "Filtrid",
+    "Jäätmejaamad, klaaspudelid, patareid."
+   ],
+   [
+    "🗑️",
+    "Konteiner täis?",
+    "Teata ühe puudutusega, et järgmine teaks."
+   ]
+  ],
+  "faq": [
+   [
+    "Mida iga punkt vastu võtab?",
+    "Ainult märgitu; puuduv materjal ei tähenda, et seda ei võeta. Vaata kohapealset silti."
+   ],
+   [
+    "Kas loend on täielik?",
+    "Ei. Paljud punktid võivad puududa või olla teisaldatud."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "container": "konteiner",
+  "centre": "jäätmejaam"
+ },
+ "filters": {
+  "centre": "🏭 Jäätmejaamad",
+  "glass": "🍾 Klaaspudelid",
+  "bat": "🔋 Patareid"
+ }
+}

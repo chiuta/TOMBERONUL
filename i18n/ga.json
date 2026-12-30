@@ -1,0 +1,61 @@
+{
+ "tagline": "cá háit le hathchúrsáil",
+ "singular": "Pointe athchúrsála",
+ "fields": {
+  "recycling_type": "Cineál",
+  "recycling:paper": "Páipéar",
+  "recycling:plastic": "Plaisteach",
+  "recycling:plastic_bottles": "Buidéil phlaisteacha",
+  "recycling:glass_bottles": "Buidéil ghloine",
+  "recycling:glass": "Gloine",
+  "recycling:cans": "Cannaí",
+  "recycling:clothes": "Éadaí",
+  "recycling:batteries": "Cadhnraí",
+  "recycling:small_appliances": "Mionfhearais",
+  "opening_hours": "Uaireanta",
+  "operator": "Oibreoir"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "full": "🗑️ Lán",
+  "gone": "❌ Níl sé ann níos mó"
+ },
+ "landing": {
+  "headline": "Cá rachaidh sé seo?",
+  "lead": "Coimeádáin agus ionaid athchúrsála sa Rómáin, mar atá in OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Scagairí",
+    "Ionaid athchúrsála, buidéil ghloine, cadhnraí."
+   ],
+   [
+    "🗑️",
+    "Coimeádán lán?",
+    "Tuairiscigh le tapáil amháin ionas go mbeidh a fhios ag an gcéad duine eile."
+   ]
+  ],
+  "faq": [
+   [
+    "Cad a ghlacann gach pointe?",
+    "A bhfuil marcáilte amháin; ní chiallaíonn ábhar ar iarraidh go ndiúltaítear dó. Seiceáil an lipéad ar an láthair."
+   ],
+   [
+    "An bhfuil an liosta iomlán?",
+    "Níl. D’fhéadfadh go leor pointí a bheith ar iarraidh nó bogtha."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "container": "coimeádán",
+  "centre": "ionad athchúrsála"
+ },
+ "filters": {
+  "centre": "🏭 Ionaid",
+  "glass": "🍾 Buidéil ghloine",
+  "bat": "🔋 Cadhnraí"
+ }
+}

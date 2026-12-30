@@ -1,0 +1,61 @@
+{
+ "tagline": "kur rūšiuoti",
+ "singular": "Rūšiavimo punktas",
+ "fields": {
+  "recycling_type": "Tipas",
+  "recycling:paper": "Popierius",
+  "recycling:plastic": "Plastikas",
+  "recycling:plastic_bottles": "Plastikiniai buteliai",
+  "recycling:glass_bottles": "Stikliniai buteliai",
+  "recycling:glass": "Stiklas",
+  "recycling:cans": "Skardinės",
+  "recycling:clothes": "Drabužiai",
+  "recycling:batteries": "Baterijos",
+  "recycling:small_appliances": "Smulki elektronika",
+  "opening_hours": "Darbo laikas",
+  "operator": "Operatorius"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "full": "🗑️ Pilna",
+  "gone": "❌ Nebeveikia"
+ },
+ "landing": {
+  "headline": "Kur tai dėti?",
+  "lead": "Rūšiavimo konteineriai ir aikštelės Rumunijoje pagal OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtrai",
+    "Rūšiavimo aikštelės, stikliniai buteliai, baterijos."
+   ],
+   [
+    "🗑️",
+    "Konteineris pilnas?",
+    "Praneškite vienu bakstelėjimu, kad kitas žinotų."
+   ]
+  ],
+  "faq": [
+   [
+    "Ką priima kiekvienas punktas?",
+    "Tik tai, kas pažymėta; nenurodyta medžiaga nereiškia, kad jos nepriima. Skaitykite nuorodą vietoje."
+   ],
+   [
+    "Ar sąrašas pilnas?",
+    "Ne. Daugelio punktų gali trūkti arba jie perkelti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "container": "konteineris",
+  "centre": "rūšiavimo aikštelė"
+ },
+ "filters": {
+  "centre": "🏭 Aikštelės",
+  "glass": "🍾 Stikliniai buteliai",
+  "bat": "🔋 Baterijos"
+ }
+}
