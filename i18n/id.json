@@ -1,0 +1,61 @@
+{
+ "tagline": "tempat daur ulang",
+ "singular": "Titik daur ulang",
+ "fields": {
+  "recycling_type": "Jenis",
+  "recycling:paper": "Kertas",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Botol plastik",
+  "recycling:glass_bottles": "Botol kaca",
+  "recycling:glass": "Kaca",
+  "recycling:cans": "Kaleng",
+  "recycling:clothes": "Pakaian",
+  "recycling:batteries": "Baterai",
+  "recycling:small_appliances": "Peralatan elektronik kecil",
+  "opening_hours": "Jam buka",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "full": "🗑️ Penuh",
+  "gone": "❌ Sudah tidak ada"
+ },
+ "landing": {
+  "headline": "Ini dibuang ke mana?",
+  "lead": "Wadah dan pusat daur ulang di Rumania, sebagaimana ditandai di OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filter",
+    "Pusat daur ulang, botol kaca, baterai."
+   ],
+   [
+    "🗑️",
+    "Wadah penuh?",
+    "Laporkan dengan satu ketukan agar orang berikutnya tahu."
+   ]
+  ],
+  "faq": [
+   [
+    "Apa yang diterima tiap titik?",
+    "Hanya yang ditandai; bahan yang tidak tercantum belum tentu ditolak. Periksa label di tempat."
+   ],
+   [
+    "Apakah daftarnya lengkap?",
+    "Tidak. Banyak titik mungkin belum ada atau sudah dipindah."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "container": "wadah",
+  "centre": "pusat daur ulang"
+ },
+ "filters": {
+  "centre": "🏭 Pusat",
+  "glass": "🍾 Botol kaca",
+  "bat": "🔋 Baterai"
+ }
+}
