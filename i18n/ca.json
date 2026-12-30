@@ -1,0 +1,61 @@
+{
+ "tagline": "on reciclar",
+ "singular": "Punt de reciclatge",
+ "fields": {
+  "recycling_type": "Tipus",
+  "recycling:paper": "Paper",
+  "recycling:plastic": "Plàstic",
+  "recycling:plastic_bottles": "Ampolles de plàstic",
+  "recycling:glass_bottles": "Ampolles de vidre",
+  "recycling:glass": "Vidre",
+  "recycling:cans": "Llaunes",
+  "recycling:clothes": "Roba",
+  "recycling:batteries": "Piles",
+  "recycling:small_appliances": "Petits electrodomèstics",
+  "opening_hours": "Horari",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "full": "🗑️ Ple",
+  "gone": "❌ Ja no hi és"
+ },
+ "landing": {
+  "headline": "On llenço això?",
+  "lead": "Contenidors i deixalleries de Romania, tal com estan marcats a OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtres",
+    "Deixalleries, ampolles de vidre, piles."
+   ],
+   [
+    "🗑️",
+    "Contenidor ple?",
+    "Informeu amb un toc perquè el següent ho sàpiga."
+   ]
+  ],
+  "faq": [
+   [
+    "Què accepta cada punt?",
+    "Només el que està marcat; que no hi consti un material no vol dir que es rebutgi. Llegiu l'etiqueta al lloc."
+   ],
+   [
+    "La llista és completa?",
+    "No. Molts punts poden faltar o haver-se mogut."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "container": "contenidor",
+  "centre": "deixalleria"
+ },
+ "filters": {
+  "centre": "🏭 Deixalleries",
+  "glass": "🍾 Ampolles de vidre",
+  "bat": "🔋 Piles"
+ }
+}
