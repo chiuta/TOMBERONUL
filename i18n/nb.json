@@ -1,0 +1,61 @@
+{
+ "tagline": "hvor du kan gjenvinne",
+ "singular": "Gjenvinningspunkt",
+ "fields": {
+  "recycling_type": "Type",
+  "recycling:paper": "Papir",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastflasker",
+  "recycling:glass_bottles": "Glassflasker",
+  "recycling:glass": "Glass",
+  "recycling:cans": "Bokser",
+  "recycling:clothes": "Klær",
+  "recycling:batteries": "Batterier",
+  "recycling:small_appliances": "Små elektriske apparater",
+  "opening_hours": "Åpningstider",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "full": "🗑️ Full",
+  "gone": "❌ Ikke der lenger"
+ },
+ "landing": {
+  "headline": "Hvor skal dette kastes?",
+  "lead": "Returbeholdere og gjenvinningsstasjoner i Romania, slik de er merket i OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtre",
+    "Gjenvinningsstasjoner, glassflasker, batterier."
+   ],
+   [
+    "🗑️",
+    "Full beholder?",
+    "Meld fra med ett trykk så nestemann får vite det."
+   ]
+  ],
+  "faq": [
+   [
+    "Hva tar hvert punkt imot?",
+    "Bare det som er merket; et materiale som mangler, beviser ikke at det blir avvist. Sjekk merkingen på stedet."
+   ],
+   [
+    "Er listen komplett?",
+    "Nei. Mange punkter kan mangle eller være flyttet."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "container": "beholder",
+  "centre": "gjenvinningsstasjon"
+ },
+ "filters": {
+  "centre": "🏭 Stasjoner",
+  "glass": "🍾 Glassflasker",
+  "bat": "🔋 Batterier"
+ }
+}

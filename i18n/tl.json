@@ -1,0 +1,61 @@
+{
+ "tagline": "saan magre-recycle",
+ "singular": "Puntong pang-recycle",
+ "fields": {
+  "recycling_type": "Uri",
+  "recycling:paper": "Papel",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Mga boteng plastik",
+  "recycling:glass_bottles": "Mga boteng salamin",
+  "recycling:glass": "Salamin",
+  "recycling:cans": "Mga lata",
+  "recycling:clothes": "Damit",
+  "recycling:batteries": "Mga baterya",
+  "recycling:small_appliances": "Maliliit na appliance",
+  "opening_hours": "Oras",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "full": "🗑️ Puno",
+  "gone": "❌ Wala na roon"
+ },
+ "landing": {
+  "headline": "Saan ito itatapon?",
+  "lead": "Mga lalagyan at sentro ng recycling sa Romania, ayon sa pagkaka-tag sa OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Mga filter",
+    "Mga sentro ng recycling, boteng salamin, baterya."
+   ],
+   [
+    "🗑️",
+    "Puno ang lalagyan?",
+    "Iulat sa isang tap para malaman ng susunod na tao."
+   ]
+  ],
+  "faq": [
+   [
+    "Ano ang tinatanggap ng bawat punto?",
+    "Kung ano lang ang naka-tag; ang kawalan ng isang materyal ay hindi patunay na tinatanggihan ito. Tingnan ang label sa mismong lugar."
+   ],
+   [
+    "Kumpleto ba ang listahan?",
+    "Hindi. Maaaring maraming punto ang kulang o inilipat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "container": "lalagyan",
+  "centre": "sentro ng recycling"
+ },
+ "filters": {
+  "centre": "🏭 Mga sentro",
+  "glass": "🍾 Mga boteng salamin",
+  "bat": "🔋 Mga baterya"
+ }
+}
