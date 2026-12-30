@@ -1,0 +1,61 @@
+{
+ "tagline": "tái chế ở đâu",
+ "singular": "Điểm tái chế",
+ "fields": {
+  "recycling_type": "Loại",
+  "recycling:paper": "Giấy",
+  "recycling:plastic": "Nhựa",
+  "recycling:plastic_bottles": "Chai nhựa",
+  "recycling:glass_bottles": "Chai thủy tinh",
+  "recycling:glass": "Thủy tinh",
+  "recycling:cans": "Lon",
+  "recycling:clothes": "Quần áo",
+  "recycling:batteries": "Pin",
+  "recycling:small_appliances": "Đồ điện nhỏ",
+  "opening_hours": "Giờ mở cửa",
+  "operator": "Đơn vị vận hành"
+ },
+ "reports": {
+  "ok": "✅ Đang hoạt động",
+  "full": "🗑️ Đầy",
+  "gone": "❌ Không còn ở đó"
+ },
+ "landing": {
+  "headline": "Thứ này bỏ vào đâu?",
+  "lead": "Thùng và trung tâm tái chế ở Romania, theo gắn thẻ trên OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Bộ lọc",
+    "Trung tâm tái chế, chai thủy tinh, pin."
+   ],
+   [
+    "🗑️",
+    "Thùng đầy?",
+    "Báo bằng một chạm để người sau biết."
+   ]
+  ],
+  "faq": [
+   [
+    "Mỗi điểm nhận gì?",
+    "Chỉ những gì được gắn thẻ; không ghi một chất liệu không có nghĩa là bị từ chối. Hãy đọc nhãn tại chỗ."
+   ],
+   [
+    "Danh sách có đầy đủ không?",
+    "Không. Nhiều điểm có thể còn thiếu hoặc đã dời."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "container": "thùng",
+  "centre": "trung tâm tái chế"
+ },
+ "filters": {
+  "centre": "🏭 Trung tâm",
+  "glass": "🍾 Chai thủy tinh",
+  "bat": "🔋 Pin"
+ }
+}
