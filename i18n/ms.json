@@ -1,0 +1,61 @@
+{
+ "tagline": "di mana hendak kitar semula",
+ "singular": "Titik kitar semula",
+ "fields": {
+  "recycling_type": "Jenis",
+  "recycling:paper": "Kertas",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Botol plastik",
+  "recycling:glass_bottles": "Botol kaca",
+  "recycling:glass": "Kaca",
+  "recycling:cans": "Tin",
+  "recycling:clothes": "Pakaian",
+  "recycling:batteries": "Bateri",
+  "recycling:small_appliances": "Barang elektrik kecil",
+  "opening_hours": "Waktu operasi",
+  "operator": "Pengendali"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "full": "🗑️ Penuh",
+  "gone": "❌ Sudah tiada di situ"
+ },
+ "landing": {
+  "headline": "Di mana hendak buang ini?",
+  "lead": "Tong dan pusat kitar semula di Romania, seperti ditandakan di OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Penapis",
+    "Pusat kitar semula, botol kaca, bateri."
+   ],
+   [
+    "🗑️",
+    "Tong penuh?",
+    "Laporkan dengan satu ketikan supaya orang seterusnya tahu."
+   ]
+  ],
+  "faq": [
+   [
+    "Apa yang diterima setiap titik?",
+    "Hanya yang ditandakan; bahan yang tidak disebut tidak bermakna ditolak. Baca label di tempat itu."
+   ],
+   [
+    "Adakah senarai ini lengkap?",
+    "Tidak. Banyak titik mungkin tiada atau sudah dipindahkan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "container": "tong",
+  "centre": "pusat kitar semula"
+ },
+ "filters": {
+  "centre": "🏭 Pusat",
+  "glass": "🍾 Botol kaca",
+  "bat": "🔋 Bateri"
+ }
+}
