@@ -1,0 +1,61 @@
+{
+ "tagline": "chiqindini qayerda qayta ishlashga topshirish",
+ "singular": "Qayta ishlash nuqtasi",
+ "fields": {
+  "recycling_type": "Turi",
+  "recycling:paper": "Qogʻoz",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Plastik butilkalar",
+  "recycling:glass_bottles": "Shisha butilkalar",
+  "recycling:glass": "Shisha",
+  "recycling:cans": "Metall bankalar",
+  "recycling:clothes": "Kiyim-kechak",
+  "recycling:batteries": "Batareyalar",
+  "recycling:small_appliances": "Kichik maishiy texnika",
+  "opening_hours": "Ish vaqti",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Ishlayapti",
+  "full": "🗑️ Toʻlgan",
+  "gone": "❌ Endi yoʻq"
+ },
+ "landing": {
+  "headline": "Buni qayerga tashlash kerak?",
+  "lead": "Ruminiyadagi qayta ishlash konteynerlari va markazlari, OpenStreetMapʼda belgilangani boʻyicha.",
+  "cards": [
+   [
+    "🔋",
+    "Filtrlar",
+    "Qayta ishlash markazlari, shisha butilkalar, batareyalar."
+   ],
+   [
+    "🗑️",
+    "Konteyner toʻlganmi?",
+    "Keyingi odam bilishi uchun bir bosishda xabar qiling."
+   ]
+  ],
+  "faq": [
+   [
+    "Har bir nuqta nimalarni qabul qiladi?",
+    "Faqat belgilanganlari koʻrsatiladi; material yoʻqligi u qabul qilinmasligini isbotlamaydi. Joyidagi yorliqni tekshiring."
+   ],
+   [
+    "Roʻyxat toʻliqmi?",
+    "Yoʻq. Koʻp nuqtalar tushib qolgan yoki koʻchirilgan boʻlishi mumkin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "container": "konteyner",
+  "centre": "qayta ishlash markazi"
+ },
+ "filters": {
+  "centre": "🏭 Markazlar",
+  "glass": "🍾 Shisha butilkalar",
+  "bat": "🔋 Batareyalar"
+ }
+}

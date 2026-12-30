@@ -1,0 +1,61 @@
+{
+ "tagline": "inda za a sake sarrafa shara",
+ "singular": "Wurin sake sarrafawa",
+ "fields": {
+  "recycling_type": "Iri",
+  "recycling:paper": "Takarda",
+  "recycling:plastic": "Roba",
+  "recycling:plastic_bottles": "Kwalaben roba",
+  "recycling:glass_bottles": "Kwalaben gilashi",
+  "recycling:glass": "Gilashi",
+  "recycling:cans": "Gwangwani",
+  "recycling:clothes": "Tufafi",
+  "recycling:batteries": "Batura",
+  "recycling:small_appliances": "Ƙananan na'urori",
+  "opening_hours": "Lokutan aiki",
+  "operator": "Mai gudanarwa"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "full": "🗑️ Ya cika",
+  "gone": "❌ Ba ta nan kuma"
+ },
+ "landing": {
+  "headline": "Ina za a kai wannan?",
+  "lead": "Kwantenoni da cibiyoyin sake sarrafawa a Romania, kamar yadda aka yi musu alama a OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Matata",
+    "Cibiyoyin sake sarrafawa, kwalaben gilashi, batura."
+   ],
+   [
+    "🗑️",
+    "Kwantena ta cika?",
+    "Ba da rahoto da dannawa ɗaya domin mutum na gaba ya sani."
+   ]
+  ],
+  "faq": [
+   [
+    "Me kowane wuri yake karɓa?",
+    "Abin da aka yi wa alama kawai; rashin wani kaya a jerin ba ya tabbatar da cewa ana ƙin karɓarsa. Duba rubutun da ke wurin."
+   ],
+   [
+    "Shin jerin ya cika?",
+    "A'a. Wurare da yawa na iya rashi ko an matsar da su."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "container": "kwantena",
+  "centre": "cibiyar sake sarrafawa"
+ },
+ "filters": {
+  "centre": "🏭 Cibiyoyi",
+  "glass": "🍾 Kwalaben gilashi",
+  "bat": "🔋 Batura"
+ }
+}

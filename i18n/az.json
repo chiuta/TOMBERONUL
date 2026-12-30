@@ -1,0 +1,61 @@
+{
+ "tagline": "harada təkrar emala vermək olar",
+ "singular": "Təkrar emal məntəqəsi",
+ "fields": {
+  "recycling_type": "Növ",
+  "recycling:paper": "Kağız",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Plastik butulkalar",
+  "recycling:glass_bottles": "Şüşə butulkalar",
+  "recycling:glass": "Şüşə",
+  "recycling:cans": "Metal bankalar",
+  "recycling:clothes": "Geyim",
+  "recycling:batteries": "Batareyalar",
+  "recycling:small_appliances": "Kiçik məişət cihazları",
+  "opening_hours": "İş saatları",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "full": "🗑️ Doludur",
+  "gone": "❌ Artıq orada deyil"
+ },
+ "landing": {
+  "headline": "Bunu hara atmaq lazımdır?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi təkrar emal konteynerləri və mərkəzləri.",
+  "cards": [
+   [
+    "🔋",
+    "Filtrlər",
+    "Təkrar emal mərkəzləri, şüşə butulkalar, batareyalar."
+   ],
+   [
+    "🗑️",
+    "Konteyner doludur?",
+    "Növbəti adamın bilməsi üçün bir toxunuşla bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Hər məntəqə nə qəbul edir?",
+    "Yalnız qeyd ediləni göstərir; materialın siyahıda olmaması onun qəbul edilmədiyini sübut etmir. Yerindəki etiketi yoxlayın."
+   ],
+   [
+    "Siyahı tamdırmı?",
+    "Xeyr. Bir çox məntəqə çatışmaya və ya köçürülmüş ola bilər."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "container": "konteyner",
+  "centre": "təkrar emal mərkəzi"
+ },
+ "filters": {
+  "centre": "🏭 Mərkəzlər",
+  "glass": "🍾 Şüşə butulkalar",
+  "bat": "🔋 Batareyalar"
+ }
+}

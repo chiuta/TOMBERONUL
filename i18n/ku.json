@@ -1,0 +1,61 @@
+{
+ "tagline": "li ku ji nû ve bizivirînî",
+ "singular": "Xala vezivirandinê",
+ "fields": {
+  "recycling_type": "Cure",
+  "recycling:paper": "Kaxez",
+  "recycling:plastic": "Plastîk",
+  "recycling:plastic_bottles": "Şûşeyên plastîk",
+  "recycling:glass_bottles": "Şûşeyên cam",
+  "recycling:glass": "Cam",
+  "recycling:cans": "Qutiyên metalî",
+  "recycling:clothes": "Cil",
+  "recycling:batteries": "Pîl",
+  "recycling:small_appliances": "Amûrên piçûk ên elektrîkî",
+  "opening_hours": "Demjimêr",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "full": "🗑️ Tije ye",
+  "gone": "❌ Êdî li wir tune"
+ },
+ "landing": {
+  "headline": "Ev diçe ku?",
+  "lead": "Konteyner û navendên vezivirandinê li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin.",
+  "cards": [
+   [
+    "🔋",
+    "Parzûn",
+    "Navendên vezivirandinê, şûşeyên cam, pîl."
+   ],
+   [
+    "🗑️",
+    "Konteyner tije ye?",
+    "Bi tikandinekê ragihîne da ku kesê din bizanibe."
+   ]
+  ],
+  "faq": [
+   [
+    "Her xal çi qebûl dike?",
+    "Tenê tiştên nîşankirî; nebûna maddeyekê îspat nake ku nayê qebûlkirin. Li wir etîketê kontrol bike."
+   ],
+   [
+    "Lîste temam e?",
+    "Na. Dibe ku gelek xal kêm bin an hatibin guheztin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "container": "konteyner",
+  "centre": "navenda vezivirandinê"
+ },
+ "filters": {
+  "centre": "🏭 Navend",
+  "glass": "🍾 Şûşeyên cam",
+  "bat": "🔋 Pîl"
+ }
+}

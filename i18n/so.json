@@ -1,0 +1,61 @@
+{
+ "tagline": "meesha dib-u-warshadaynta",
+ "singular": "Goob dib-u-warshadayn",
+ "fields": {
+  "recycling_type": "Nooca",
+  "recycling:paper": "Waraaq",
+  "recycling:plastic": "Balaastiig",
+  "recycling:plastic_bottles": "Dhalooyin balaastiig ah",
+  "recycling:glass_bottles": "Dhalooyin quraarad ah",
+  "recycling:glass": "Quraarad",
+  "recycling:cans": "Qasacado",
+  "recycling:clothes": "Dhar",
+  "recycling:batteries": "Beytariyo",
+  "recycling:small_appliances": "Qalab koronto oo yaryar",
+  "opening_hours": "Saacadaha",
+  "operator": "Hawlwadeenka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "full": "🗑️ Wuu buuxaa",
+  "gone": "❌ Hadda halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Tani xaggee la geeyaa?",
+  "lead": "Weelasha iyo xarumaha dib-u-warshadaynta ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Shaandhooyin",
+    "Xarumaha dib-u-warshadaynta, dhalooyinka quraaradda, beytariyada."
+   ],
+   [
+    "🗑️",
+    "Weelku ma buuxaa?",
+    "Hal taabasho ku soo sheeg si qofka xiga u ogaado."
+   ]
+  ],
+  "faq": [
+   [
+    "Goob kasta maxay aqbashaa?",
+    "Kaliya waxa lagu calaamadiyay; walax maqan ma caddeynayso in la diidayo. Calaamadda goobta ka hubi."
+   ],
+   [
+    "Liisku ma dhammaystiran yahay?",
+    "Maya. Goobo badan way maqnaan karaan ama waa la rari karaa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "container": "weel",
+  "centre": "xarun dib-u-warshadayn"
+ },
+ "filters": {
+  "centre": "🏭 Xarumo",
+  "glass": "🍾 Dhalooyin quraarad ah",
+  "bat": "🔋 Beytariyo"
+ }
+}

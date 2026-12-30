@@ -1,0 +1,61 @@
+{
+ "tagline": "የት እንደሚታደስ (ሪሳይክል)",
+ "singular": "የሪሳይክል ነጥብ",
+ "fields": {
+  "recycling_type": "ዓይነት",
+  "recycling:paper": "ወረቀት",
+  "recycling:plastic": "ፕላስቲክ",
+  "recycling:plastic_bottles": "የፕላስቲክ ጠርሙሶች",
+  "recycling:glass_bottles": "የብርጭቆ ጠርሙሶች",
+  "recycling:glass": "ብርጭቆ",
+  "recycling:cans": "ቆርቆሮ ጣሳዎች",
+  "recycling:clothes": "ልብስ",
+  "recycling:batteries": "ባትሪዎች",
+  "recycling:small_appliances": "አነስተኛ የኤሌክትሪክ ዕቃዎች",
+  "opening_hours": "የሥራ ሰዓት",
+  "operator": "አስተዳዳሪ ድርጅት"
+ },
+ "reports": {
+  "ok": "✅ ይሠራል",
+  "full": "🗑️ ሞልቷል",
+  "gone": "❌ ከእንግዲህ የለም"
+ },
+ "landing": {
+  "headline": "ይህ የት ይጣላል?",
+  "lead": "በሮማኒያ ያሉ የሪሳይክል ገንዳዎችና ማዕከላት፣ በOpenStreetMap እንደተመዘገቡ።",
+  "cards": [
+   [
+    "🔋",
+    "ማጣሪያዎች",
+    "የሪሳይክል ማዕከላት፣ የብርጭቆ ጠርሙሶች፣ ባትሪዎች።"
+   ],
+   [
+    "🗑️",
+    "ገንዳው ሞልቷል?",
+    "ቀጣዩ ሰው እንዲያውቅ በአንድ ንክኪ ያሳውቁ።"
+   ]
+  ],
+  "faq": [
+   [
+    "እያንዳንዱ ነጥብ ምን ይቀበላል?",
+    "የተመዘገበው ብቻ ነው የሚታየው፤ አንድ ቁስ አለመጠቀሱ አይቀበሉትም ማለት አይደለም። በቦታው ያለውን መለያ ይመልከቱ።"
+   ],
+   [
+    "ዝርዝሩ የተሟላ ነው?",
+    "አይ። ብዙ ነጥቦች ሊጎድሉ ወይም ተዛውረው ሊሆን ይችላል።"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "አዎ",
+  "no": "አይ",
+  "limited": "ውስን",
+  "container": "ገንዳ",
+  "centre": "የሪሳይክል ማዕከል"
+ },
+ "filters": {
+  "centre": "🏭 ማዕከላት",
+  "glass": "🍾 የብርጭቆ ጠርሙሶች",
+  "bat": "🔋 ባትሪዎች"
+ }
+}

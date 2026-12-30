@@ -1,0 +1,61 @@
+{
+ "tagline": "lapho ungagaywa khona kabusha udoti",
+ "singular": "Iphuzu lokugaywa kabusha",
+ "fields": {
+  "recycling_type": "Uhlobo",
+  "recycling:paper": "Iphepha",
+  "recycling:plastic": "Ipulasitiki",
+  "recycling:plastic_bottles": "Amabhodlela epulasitiki",
+  "recycling:glass_bottles": "Amabhodlela engilazi",
+  "recycling:glass": "Ingilazi",
+  "recycling:cans": "Amathini",
+  "recycling:clothes": "Izingubo",
+  "recycling:batteries": "Amabhethri",
+  "recycling:small_appliances": "Izinto zikagesi ezincane",
+  "opening_hours": "Amahora",
+  "operator": "Umsebenzisi ophethe"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "full": "🗑️ Kugcwele",
+  "gone": "❌ Ayisekho lapho"
+ },
+ "landing": {
+  "headline": "Lokhu kuyaphi?",
+  "lead": "Iziqukathi nezikhungo zokugaywa kabusha eRomania, njengoba kumakiwe ku-OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Izihlungi",
+    "Izikhungo zokugaywa kabusha, amabhodlela engilazi, amabhethri."
+   ],
+   [
+    "🗑️",
+    "Isiqukathi sigcwele?",
+    "Bika ngokuthepha kanye ukuze umuntu olandelayo azi."
+   ]
+  ],
+  "faq": [
+   [
+    "Iphuzu ngalinye lamukelani?",
+    "Kuphela lokho okumakiwe; into engabaliwe ayifakazeli ukuthi iyenqatshwa. Hlola ilebula lapho."
+   ],
+   [
+    "Ingabe uhlu luphelele?",
+    "Cha. Amaphuzu amaningi kungenzeka awekho noma asusiwe."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "container": "isiqukathi",
+  "centre": "isikhungo sokugaywa kabusha"
+ },
+ "filters": {
+  "centre": "🏭 Izikhungo",
+  "glass": "🍾 Amabhodlela engilazi",
+  "bat": "🔋 Amabhethri"
+ }
+}

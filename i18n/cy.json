@@ -1,0 +1,61 @@
+{
+ "tagline": "ble i ailgylchu",
+ "singular": "Pwynt ailgylchu",
+ "fields": {
+  "recycling_type": "Math",
+  "recycling:paper": "Papur",
+  "recycling:plastic": "Plastig",
+  "recycling:plastic_bottles": "Poteli plastig",
+  "recycling:glass_bottles": "Poteli gwydr",
+  "recycling:glass": "Gwydr",
+  "recycling:cans": "Caniau",
+  "recycling:clothes": "Dillad",
+  "recycling:batteries": "Batris",
+  "recycling:small_appliances": "Offer trydanol bach",
+  "opening_hours": "Oriau",
+  "operator": "Gweithredwr"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "full": "🗑️ Llawn",
+  "gone": "❌ Ddim yno bellach"
+ },
+ "landing": {
+  "headline": "I ble mae hwn yn mynd?",
+  "lead": "Cynwysyddion a chanolfannau ailgylchu yn Rwmania, fel y'u tagiwyd yn OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Hidlyddion",
+    "Canolfannau ailgylchu, poteli gwydr, batris."
+   ],
+   [
+    "🗑️",
+    "Cynhwysydd yn llawn?",
+    "Rhowch wybod ag un tap fel bod y person nesaf yn gwybod."
+   ]
+  ],
+  "faq": [
+   [
+    "Beth mae pob pwynt yn ei dderbyn?",
+    "Dim ond yr hyn sydd wedi'i dagio; nid yw deunydd coll yn profi ei fod yn cael ei wrthod. Edrychwch ar y label ar y safle."
+   ],
+   [
+    "Ydy'r rhestr yn gyflawn?",
+    "Nac ydy. Gall llawer o bwyntiau fod ar goll neu wedi symud."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "container": "cynhwysydd",
+  "centre": "canolfan ailgylchu"
+ },
+ "filters": {
+  "centre": "🏭 Canolfannau",
+  "glass": "🍾 Poteli gwydr",
+  "bat": "🔋 Batris"
+ }
+}

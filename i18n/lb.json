@@ -1,0 +1,61 @@
+{
+ "tagline": "wou recycléieren",
+ "singular": "Recyclingpunkt",
+ "fields": {
+  "recycling_type": "Typ",
+  "recycling:paper": "Pabeier",
+  "recycling:plastic": "Plastik",
+  "recycling:plastic_bottles": "Plastiksfläschen",
+  "recycling:glass_bottles": "Glasfläschen",
+  "recycling:glass": "Glas",
+  "recycling:cans": "Béchsen",
+  "recycling:clothes": "Kleeder",
+  "recycling:batteries": "Batterien",
+  "recycling:small_appliances": "Kleng Elektrogeräter",
+  "opening_hours": "Ëffnungszäiten",
+  "operator": "Bedreiwer"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "full": "🗑️ Voll",
+  "gone": "❌ Net méi do"
+ },
+ "landing": {
+  "headline": "Wouhinner domat?",
+  "lead": "Recyclingcontaineren a Recyclingzentren a Rumänien, wéi an OpenStreetMap agedroen.",
+  "cards": [
+   [
+    "🔋",
+    "Filteren",
+    "Recyclingzentren, Glasfläschen, Batterien."
+   ],
+   [
+    "🗑️",
+    "Container voll?",
+    "Mellt et mat engem Tipp, sou datt deen Nächste Bescheed weess."
+   ]
+  ],
+  "faq": [
+   [
+    "Wat hëlt all Punkt un?",
+    "Nëmmen dat, wat agedroen ass; e Material, dat feelt, beweist net, datt et refuséiert gëtt. Kuckt d'Etikett op der Plaz."
+   ],
+   [
+    "Ass d'Lëscht komplett?",
+    "Nee. Vill Punkte kënne feelen oder verluecht sinn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "container": "Container",
+  "centre": "Recyclingzentrum"
+ },
+ "filters": {
+  "centre": "🏭 Zentren",
+  "glass": "🍾 Glasfläschen",
+  "bat": "🔋 Batterien"
+ }
+}

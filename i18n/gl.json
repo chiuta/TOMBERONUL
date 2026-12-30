@@ -1,0 +1,61 @@
+{
+ "tagline": "onde reciclar",
+ "singular": "Punto de reciclaxe",
+ "fields": {
+  "recycling_type": "Tipo",
+  "recycling:paper": "Papel",
+  "recycling:plastic": "Plástico",
+  "recycling:plastic_bottles": "Botellas de plástico",
+  "recycling:glass_bottles": "Botellas de vidro",
+  "recycling:glass": "Vidro",
+  "recycling:cans": "Latas",
+  "recycling:clothes": "Roupa",
+  "recycling:batteries": "Pilas",
+  "recycling:small_appliances": "Pequenos electrodomésticos",
+  "opening_hours": "Horario",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "full": "🗑️ Cheo",
+  "gone": "❌ Xa non existe"
+ },
+ "landing": {
+  "headline": "Onde vai isto?",
+  "lead": "Colectores e centros de reciclaxe de Romanía, segundo están etiquetados en OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filtros",
+    "Centros de reciclaxe, botellas de vidro, pilas."
+   ],
+   [
+    "🗑️",
+    "Colector cheo?",
+    "Comunícao cun toque para que o saiba a seguinte persoa."
+   ]
+  ],
+  "faq": [
+   [
+    "Que acepta cada punto?",
+    "Só o que está etiquetado; que falte un material non demostra que se rexeite. Comproba a etiqueta no lugar."
+   ],
+   [
+    "Está completa a lista?",
+    "Non. Poden faltar ou haberse trasladado moitos puntos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "container": "colector",
+  "centre": "centro de reciclaxe"
+ },
+ "filters": {
+  "centre": "🏭 Centros",
+  "glass": "🍾 Botellas de vidro",
+  "bat": "🔋 Pilas"
+ }
+}

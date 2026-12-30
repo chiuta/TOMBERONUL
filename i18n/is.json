@@ -1,0 +1,61 @@
+{
+ "tagline": "hvar á að endurvinna",
+ "singular": "Grenndarstöð",
+ "fields": {
+  "recycling_type": "Tegund",
+  "recycling:paper": "Pappír",
+  "recycling:plastic": "Plast",
+  "recycling:plastic_bottles": "Plastflöskur",
+  "recycling:glass_bottles": "Glerflöskur",
+  "recycling:glass": "Gler",
+  "recycling:cans": "Dósir",
+  "recycling:clothes": "Föt",
+  "recycling:batteries": "Rafhlöður",
+  "recycling:small_appliances": "Smáraftæki",
+  "opening_hours": "Opnunartími",
+  "operator": "Rekstraraðili"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "full": "🗑️ Fullt",
+  "gone": "❌ Ekki lengur þarna"
+ },
+ "landing": {
+  "headline": "Hvert á þetta að fara?",
+  "lead": "Endurvinnslugámar og endurvinnslustöðvar í Rúmeníu, eins og þau eru merkt í OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Síur",
+    "Endurvinnslustöðvar, glerflöskur, rafhlöður."
+   ],
+   [
+    "🗑️",
+    "Fullur gámur?",
+    "Tilkynntu með einni snertingu svo næsti viti af því."
+   ]
+  ],
+  "faq": [
+   [
+    "Við hverju tekur hver staður?",
+    "Aðeins það sem er merkt; þótt efni vanti sannar það ekki að því sé hafnað. Skoðaðu merkingar á staðnum."
+   ],
+   [
+    "Er listinn tæmandi?",
+    "Nei. Marga staði getur vantað eða þeir verið færðir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "container": "gámur",
+  "centre": "endurvinnslustöð"
+ },
+ "filters": {
+  "centre": "🏭 Stöðvar",
+  "glass": "🍾 Glerflöskur",
+  "bat": "🔋 Rafhlöður"
+ }
+}

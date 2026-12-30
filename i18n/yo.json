@@ -1,0 +1,61 @@
+{
+ "tagline": "ibi tí a ti lè tún ohun èlò ṣe lò",
+ "singular": "Ojú-ibi àtúnlò",
+ "fields": {
+  "recycling_type": "Irú",
+  "recycling:paper": "Bébà",
+  "recycling:plastic": "Ike",
+  "recycling:plastic_bottles": "Ìgò ike",
+  "recycling:glass_bottles": "Ìgò dígí",
+  "recycling:glass": "Dígí",
+  "recycling:cans": "Agolo",
+  "recycling:clothes": "Aṣọ",
+  "recycling:batteries": "Bátìrì",
+  "recycling:small_appliances": "Ohun èlò iná kéékèèké",
+  "opening_hours": "Àwọn wákàtí",
+  "operator": "Olùṣàkóso"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "full": "🗑️ Ó kún",
+  "gone": "❌ Kò sí níbẹ̀ mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni èyí máa lọ?",
+  "lead": "Àwọn àpótí àti ibùdó àtúnlò ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Àwọn asẹ́",
+    "Ibùdó àtúnlò, ìgò dígí, bátìrì."
+   ],
+   [
+    "🗑️",
+    "Àpótí ti kún?",
+    "Jábọ̀ pẹ̀lú ìtẹ̀ kan kí ẹni tó ń bọ̀ lè mọ̀."
+   ]
+  ],
+  "faq": [
+   [
+    "Kí ni ojú-ibi kọ̀ọ̀kan ń gbà?",
+    "Ohun tí a sàmì sí nìkan; bí ohun kan kò bá sí nínú àkójọ, kò fihàn pé wọn kì í gbà á. Ṣàyẹ̀wò àmì tó wà níbẹ̀."
+   ],
+   [
+    "Ṣé àkójọ náà pé?",
+    "Rárá. Ọ̀pọ̀ ojú-ibi lè máà sí níbẹ̀ tàbí kí a ti gbé wọn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "container": "àpótí ìkódọ̀tí",
+  "centre": "ibùdó àtúnlò"
+ },
+ "filters": {
+  "centre": "🏭 Àwọn ibùdó",
+  "glass": "🍾 Ìgò dígí",
+  "bat": "🔋 Bátìrì"
+ }
+}

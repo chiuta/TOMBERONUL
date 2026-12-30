@@ -1,0 +1,61 @@
+{
+ "tagline": "gdje reciklirati",
+ "singular": "Reciklažna tačka",
+ "fields": {
+  "recycling_type": "Vrsta",
+  "recycling:paper": "Papir",
+  "recycling:plastic": "Plastika",
+  "recycling:plastic_bottles": "Plastične boce",
+  "recycling:glass_bottles": "Staklene boce",
+  "recycling:glass": "Staklo",
+  "recycling:cans": "Limenke",
+  "recycling:clothes": "Odjeća",
+  "recycling:batteries": "Baterije",
+  "recycling:small_appliances": "Mali kućanski aparati",
+  "opening_hours": "Radno vrijeme",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "full": "🗑️ Puno",
+  "gone": "❌ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje ovo ide?",
+  "lead": "Kontejneri i centri za reciklažu u Rumuniji, kako su označeni u OpenStreetMap.",
+  "cards": [
+   [
+    "🔋",
+    "Filteri",
+    "Reciklažni centri, staklene boce, baterije."
+   ],
+   [
+    "🗑️",
+    "Pun kontejner?",
+    "Prijavite jednim dodirom da sljedeća osoba zna."
+   ]
+  ],
+  "faq": [
+   [
+    "Šta prima svaka tačka?",
+    "Samo ono što je označeno; ako neki materijal nije naveden, to ne dokazuje da se ne prima. Provjerite oznaku na licu mjesta."
+   ],
+   [
+    "Da li je spisak potpun?",
+    "Ne. Mnoge tačke možda nedostaju ili su premještene."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "container": "kontejner",
+  "centre": "reciklažni centar"
+ },
+ "filters": {
+  "centre": "🏭 Centri",
+  "glass": "🍾 Staklene boce",
+  "bat": "🔋 Baterije"
+ }
+}

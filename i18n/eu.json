@@ -1,0 +1,61 @@
+{
+ "tagline": "non birziklatu",
+ "singular": "Birziklatze-puntua",
+ "fields": {
+  "recycling_type": "Mota",
+  "recycling:paper": "Papera",
+  "recycling:plastic": "Plastikoa",
+  "recycling:plastic_bottles": "Plastikozko botilak",
+  "recycling:glass_bottles": "Beirazko botilak",
+  "recycling:glass": "Beira",
+  "recycling:cans": "Latak",
+  "recycling:clothes": "Arropa",
+  "recycling:batteries": "Pilak",
+  "recycling:small_appliances": "Etxetresna txikiak",
+  "opening_hours": "Ordutegia",
+  "operator": "Operadorea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "full": "🗑️ Beteta",
+  "gone": "❌ Jada ez dago"
+ },
+ "landing": {
+  "headline": "Nora doa hau?",
+  "lead": "Errumaniako birziklatze-edukiontziak eta zentroak, OpenStreetMap-en etiketatutakoak.",
+  "cards": [
+   [
+    "🔋",
+    "Iragazkiak",
+    "Birziklatze-zentroak, beirazko botilak, pilak."
+   ],
+   [
+    "🗑️",
+    "Edukiontzia beteta?",
+    "Jakinarazi sakatze bakarrarekin, hurrengoak jakin dezan."
+   ]
+  ],
+  "faq": [
+   [
+    "Zer onartzen du puntu bakoitzak?",
+    "Etiketatuta dagoena bakarrik; material bat falta izateak ez du frogatzen onartzen ez denik. Begiratu etiketa bertan."
+   ],
+   [
+    "Zerrenda osoa da?",
+    "Ez. Baliteke puntu asko falta izatea edo lekuz aldatu izana."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "container": "edukiontzia",
+  "centre": "birziklatze-zentroa"
+ },
+ "filters": {
+  "centre": "🏭 Zentroak",
+  "glass": "🍾 Beirazko botilak",
+  "bat": "🔋 Pilak"
+ }
+}
